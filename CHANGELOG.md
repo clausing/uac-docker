@@ -3,6 +3,18 @@
 <!-- markdownlint-disable MD033 -->
 This file will be used to document notable changes
 
+## 2026-12-09
+
+### Changed
+
+- Updated to v3.5.0
+
+## 2026-09-17
+
+### Changed
+
+- Updated to v3.4.0
+
 ## 2026-04-30
 
 ### Changed
